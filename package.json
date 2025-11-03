@@ -1,6 +1,6 @@
 {
-  "name": "wxt-vue-starter",
-  "description": "manifest.json description",
+  "name": "wxt-vue-study",
+  "description": "WXT + Vue 示例",
   "private": true,
   "version": "0.0.0",
   "type": "module",
